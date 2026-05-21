@@ -1,0 +1,30 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --clr-bg:        #f0e6d8;
+  --clr-dashboard: #e0cfc0;
+  --clr-user-card: #b8d4e8;
+  --clr-weather:   #c8dfc0;
+  --clr-warning:   #e8e8a8;
+  --clr-text:      #3a2e24;
+  --clr-muted:     #7a6a5a;
+  --radius:        1rem;
+  --font:          system-ui, sans-serif;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--clr-bg);
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
